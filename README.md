@@ -1,5 +1,5 @@
-# 💫 About Me:
-Founded by Zohan & Mayank
+# 💫 About us:
+We Build - Solve - Publish , Professional Websites for your brand,company,stores.
 
 
 ## 🌐 Socials:
